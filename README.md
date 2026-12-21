@@ -18,7 +18,7 @@ It was moved from WordPress.com in December 2026.
 Edit the HTML inside `<div class="entry-content">` on a page and commit; GitHub Pages republishes within a minute or two.
 To add a document, put it under `wp-content/uploads/` (or a new `files/` folder) and link to it with a relative path.
 
-## Going live on ericpaulrogers.com
+## Domain
 
-While this is a preview, every page carries `<meta name="robots" content="noindex">` and `robots.txt` blocks crawlers.
-At switch-over: remove those, add a `CNAME` file containing `ericpaulrogers.com`, and point the domain's DNS at GitHub Pages.
+`CNAME` holds `ericpaulrogers.com`. DNS (at the registrar) points the apex at GitHub Pages' A/AAAA addresses
+and `www` at `ericpaulrogers.github.io`. Keep the `_atproto` TXT record: it verifies the Bluesky handle.
