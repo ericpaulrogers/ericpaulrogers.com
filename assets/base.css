@@ -75,3 +75,5 @@ body .entry-content > .epr-return,body .entry-content > div > .epr-return,body.p
 .file-type{color:#5c6669;font-size:.85em;white-space:nowrap}
 .page-id-535 .entry-content ul{list-style:none;margin-left:0}
 .site-footer{padding:28px max(5%,calc((100% - 1040px)/2))}
+.epr-career .epr-career-dates + h3{margin:0 0 4px!important}
+.epr-experience section > h2{margin-top:32px}
