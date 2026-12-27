@@ -3,8 +3,8 @@
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:#f5f3ef;color:#1a1a1a;font-family:Merriweather,Georgia,serif;font-size:16px;line-height:1.75}
-a{color:#2271b1}
-a:hover,a:focus{color:#1a5a8e}
+a{color:#285e63}
+a:hover,a:focus{color:#172f34}
 img{max-width:100%;height:auto}
 .skip-link{position:absolute;left:-9999px;top:0}
 .skip-link:focus{left:8px;top:8px;z-index:100;background:#fff;padding:8px 12px}
@@ -16,7 +16,7 @@ img{max-width:100%;height:auto}
 .site-description{color:#686868;font-size:13px;margin:4px 0 0;font-family:Montserrat,"Helvetica Neue",sans-serif}
 .primary-menu{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 22px;font-family:Montserrat,"Helvetica Neue",sans-serif;font-size:15px}
 .primary-menu a{color:#1a1a1a;text-decoration:none;padding:6px 0;display:inline-block}
-.primary-menu a:hover,.primary-menu .current-menu-item a{color:#2271b1}
+.primary-menu a:hover,.primary-menu .current-menu-item a{color:#285e63}
 .primary-menu .current-menu-item a{border-bottom:2px solid currentColor}
 .site-content{padding:0 7.6923%}
 .site-main{margin-bottom:56px}
@@ -61,3 +61,17 @@ body:has(.is-sticky-nav) .entry-content :is(h2,h3)[id]{scroll-margin-top:84px}
 .epr-earlier .when-open,.epr-earlier[open] .when-closed{display:none}
 .epr-earlier[open] .when-open{display:inline}
 @media print{.to-top{display:none}.epr-local-nav.is-sticky-nav{position:static}}
+
+/* Footer contact links */
+.footer-links{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-wrap:wrap;gap:4px 22px;font-size:14px}
+.footer-links a{display:inline-block;padding:6px 0;color:#285e63;text-underline-offset:4px}
+.footer-links a:hover{color:#172f34}
+.site-footer a:focus-visible,.primary-menu a:focus-visible,.site-title a:focus-visible{outline:3px solid #ad6635;outline-offset:3px}
+/* Spacing and small labels */
+.epr-home .epr-grid-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.epr-home .epr-grid + h3{margin-top:8px}
+@media(max-width:760px){.epr-home .epr-grid-two{grid-template-columns:1fr}}
+body .entry-content > .epr-return,body .entry-content > div > .epr-return,body.page .epr-directory ~ .epr-return{padding:32px 0;margin:48px 0 0;border-top:1px solid #deded6}
+.file-type{color:#5c6669;font-size:.85em;white-space:nowrap}
+.page-id-535 .entry-content ul{list-style:none;margin-left:0}
+.site-footer{padding:28px max(5%,calc((100% - 1040px)/2))}
