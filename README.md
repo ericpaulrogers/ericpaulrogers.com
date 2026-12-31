@@ -10,7 +10,7 @@ It was moved from WordPress.com in December 2026.
 - `index.html` – home page
 - `<page-slug>/index.html` – one folder per page, keeping the WordPress addresses
   (e.g. `/publications-presentations-courses-taught/`) so existing links keep working
-- `wp-content/uploads/…` – images and documents (CV, publication PDFs, family papers), at the same paths they had on WordPress
+- `wp-content/uploads/…` – images and documents (CV, publication PDFs), at the same paths they had on WordPress
 - `assets/base.css` – page layout; `assets/custom.css` – the site's own styling, carried over from WordPress
 
 ## Editing
